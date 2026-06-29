@@ -8,7 +8,9 @@
 - Greek chicken bowls
 - Teriyaki salmon bowls
 
-Assumption: each recipe is made once for 3 people.
+Assumption: each recipe is made once. Burrito bowls make about 5 bowls; the other recipes serve 3 people.
+
+Planning note: the chicken sandwiches and Greek bowls both use romaine, so the shopping list consolidates them into one larger romaine purchase for this week.
 
 ## Complete Shopping List
 
@@ -24,8 +26,7 @@ Assumption: each recipe is made once for 3 people.
 - [ ] 1 green bell pepper
 - [ ] 1 tomato
 - [ ] 2 small red onions
-- [ ] 1 head or bag of lettuce
-- [ ] 1 bag chopped romaine
+- [ ] 1 large package romaine hearts or 1 large head romaine, for chicken sandwiches and Greek bowls
 - [ ] 1 Fred Meyer summer salad kit or prepared summer salad
 - [ ] 1 container cherry or grape tomatoes
 - [ ] 2 cucumbers
@@ -37,7 +38,7 @@ Assumption: each recipe is made once for 3 people.
 ### Dairy and Refrigerated
 
 - [ ] 1 large bag shredded Mexican blend cheese, or 2 small bags if you want separate cheese for chili and burrito bowls
-- [ ] Sliced cheese, optional for chicken sandwiches
+- [ ] 3 slices cheese for chicken sandwiches
 - [ ] 1 large tub sour cream, or 2 regular tubs for burrito bowls and chili
 - [ ] 1 small container crumbled feta
 - [ ] 1 tub tzatziki sauce
@@ -51,7 +52,7 @@ Assumption: each recipe is made once for 3 people.
 ### Grains, Bread, and Crackers
 
 - [ ] 3 brioche buns
-- [ ] 2 cups dry brown rice
+- [ ] 3 cups dry brown rice
 - [ ] 3/4 cup dry quinoa
 - [ ] 1 box saltine crackers
 - [ ] 1 bag tortilla chips

@@ -1,9 +1,9 @@
-## Carnitas burrito bowl shopping list for 3 people
+## Carnitas burrito bowl shopping list for about 5 bowls
 
 **Main**
 
 * **1 package pre-cooked carnitas** from Fred Meyer
-* **1 cup dry brown rice**
+* **2 cups dry brown rice**
 * **1 can pinto beans** — 15 oz
 * **1 container pre-made pico de gallo** from Fred Meyer
 
@@ -19,7 +19,7 @@
 
 ## Simple instructions
 
-1. Start **1 cup dry brown rice** in the rice cooker with the amount of water your cooker recommends.
+1. Start **2 cups dry brown rice** in the rice cooker with the amount of water your cooker recommends.
 2. Heat the **carnitas** in the microwave according to package directions.
 3. Heat the **pinto beans** in the microwave.
 4. Build bowls: brown rice, carnitas, pinto beans, pico de gallo, cheese, and sour cream.

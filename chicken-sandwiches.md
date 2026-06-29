@@ -10,8 +10,8 @@
 
 * **1 tomato**
 * **1 small red onion**
-* **1 head or bag of lettuce**
-* **Sliced cheese**, optional
+* **Romaine lettuce leaves**
+* **3 slices cheese**
 * **Mayo or sandwich sauce**, optional
 
 **Side**
@@ -24,5 +24,5 @@
 2. Grill chicken until cooked through and it reaches **165°F**.
 3. Toast brioche buns on the grill, optional.
 4. Slice tomato and red onion, and wash lettuce if needed.
-5. Build sandwiches: bun, grilled chicken, lettuce, tomato, red onion, and any sauce or cheese.
+5. Build sandwiches: bun, grilled chicken, sliced cheese, lettuce, tomato, red onion, and any sauce.
 6. Serve with the **Fred Meyer summer salad** on the side.
