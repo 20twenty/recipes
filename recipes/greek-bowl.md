@@ -1,5 +1,7 @@
 # Greek bowls
 
+<img src="https://eatwithclarity.com/wp-content/uploads/2024/04/greek-chicken-bowls.jpg" style="width:300px">
+
 ## Shopping list for 3 people
 **Main**
 
@@ -23,3 +25,5 @@
 3. Cook chicken in a pan, grill, or air fryer until it reaches **165°F**.
 4. Chop cucumber, tomatoes, and red onion.
 5. Build bowls: quinoa, romaine, veggies, sliced chicken, feta, and **tzatziki** on top.
+
+Inspired by: https://eatwithclarity.com/greek-chicken-bowls/
