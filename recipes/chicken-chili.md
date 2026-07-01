@@ -1,6 +1,6 @@
-## White chicken chili
+# White chicken chili
 
-**Shopping list for 3 people**
+## Shopping list for 3 people
 
 * **1 lb ground chicken**
 * **1 packet McCormick White Chicken Chili Seasoning Mix**
@@ -12,7 +12,7 @@
 * **Sour cream**
 * **Saltine crackers**
 
-**Simple instructions**
+## Simple instructions
 
 1. Dice the **poblano pepper**.
 2. Brown **ground chicken** in a pot over medium heat.

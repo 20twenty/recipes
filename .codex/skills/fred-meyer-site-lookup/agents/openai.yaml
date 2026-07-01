@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fred Meyer Site Lookup"
+  short_description: "Read Fred Meyer product data in Chrome"
+  default_prompt: "Use $fred-meyer-site-lookup to look up current Fred Meyer Sunnyside product data read-only."

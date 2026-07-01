@@ -73,8 +73,8 @@ Planning note: the chicken sandwiches and Greek bowls both use romaine, so the s
 
 ## Recipe Sources
 
-- `turkey-chili.md`
-- `chicken-sandwiches.md`
-- `burrito-bowls.md`
-- `greek-bowl.md`
-- `teriyaki-salmon-bowls.md`
+- `recipes/turkey-chili.md`
+- `recipes/chicken-sandwiches.md`
+- `recipes/burrito-bowls.md`
+- `recipes/greek-bowl.md`
+- `recipes/teriyaki-salmon-bowls.md`

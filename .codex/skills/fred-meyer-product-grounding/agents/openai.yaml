@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fred Meyer Product Grounding"
+  short_description: "Ground meal-plan lists in Fred Meyer products"
+  default_prompt: "Use $fred-meyer-product-grounding to ground this weekly meal plan shopping list in Fred Meyer Sunnyside products."

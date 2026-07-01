@@ -1,0 +1,4 @@
+interface:
+  display_name: "Grocery Shopping Preferences"
+  short_description: "Rank grocery products by store-brand and sale preferences"
+  default_prompt: "Use $grocery-shopping-preferences to rank grocery product candidates using my store-brand and sale-price preferences."

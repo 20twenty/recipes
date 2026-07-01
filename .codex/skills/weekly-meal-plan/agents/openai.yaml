@@ -1,0 +1,4 @@
+interface:
+  display_name: "Weekly Meal Plan"
+  short_description: "Build weekly grocery lists from repo recipes"
+  default_prompt: "Use $weekly-meal-plan to make a weekly meal plan shopping list from these recipes: turkey chili, chicken sandwiches, burrito bowls."

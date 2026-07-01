@@ -1,4 +1,8 @@
-## Updated shopping list for 3 people
+# Teriyaki Salmon Bowls
+
+<img src="https://therealfooddietitians.com/wp-content/uploads/2022/04/Teriyaki-Salmon-Bowls-6-730x1095.jpg" style="width:300px"/>
+
+## Shopping list for 3 people
 
 **Main**
 
@@ -23,3 +27,6 @@
 4. Broil salmon **7–8 minutes**, or bake/air fry until it flakes easily.
 5. Chop cucumber, avocado, and green onions.
 6. Build bowls: brown rice, salmon, cucumber, carrots, edamame, avocado, extra teriyaki sauce, green onions, and sesame seeds.
+
+Inspired by: https://therealfooddietitians.com/teriyaki-salmon-bowls/
+

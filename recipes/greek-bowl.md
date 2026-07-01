@@ -1,5 +1,6 @@
-## Updated Greek bowl shopping list for 3 people
+# Greek bowls
 
+## Shopping list for 3 people
 **Main**
 
 * **1 lb boneless skinless chicken breasts**

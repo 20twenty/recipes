@@ -1,0 +1,4 @@
+interface:
+  display_name: "Recipe Builder"
+  short_description: "Simplify recipes into the repo format"
+  default_prompt: "Use $recipe-builder to turn this recipe into a simple repo recipe: [paste recipe or URL]."
