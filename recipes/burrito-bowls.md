@@ -1,4 +1,8 @@
-## Carnitas burrito bowl shopping list for about 5 bowls
+# Carnitas burrito bowls
+
+<img src="../images/burrito-bowls.png" style="width:300px"/>
+
+## Shopping list for about 5 bowls
 
 **Main**
 

@@ -6,7 +6,7 @@
 **Main**
 
 * **1 lb boneless skinless chicken breasts**
-* **1 bottle Greek dressing or Greek chicken marinade**
+* **1 jar Cavender's All-Purpose Greek Seasoning** (3.25 oz)
 * **1 tub tzatziki sauce**
 * **¾ cup dry quinoa**
 
@@ -20,7 +20,7 @@
 
 ## Simple instructions
 
-1. Marinate chicken in **Greek dressing/marinade** for at least **30 minutes**.
+1. Coat chicken with a little olive oil and season generously with **Cavender's Greek seasoning**.
 2. Cook **¾ cup dry quinoa** on the stove with **1½ cups water**: bring to a boil, cover, simmer about **15 minutes**, then rest covered **5 minutes** and fluff.
 3. Cook chicken in a pan, grill, or air fryer until it reaches **165°F**.
 4. Chop cucumber, tomatoes, and red onion.
